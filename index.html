@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4521数独</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+    <header>
+        <h1>4521数独</h1>
+        <div class="subtitle">4・5・2・1の4つの数字だけで遊ぶ数独</div>
+    </header>
+
+    <div class="card">
+        <div class="top-bar">
+            <div class="timer" id="timer">00:00</div>
+            <div style="font-size:0.82rem; color:#888;">各行・列・2×2ブロックに<br>1,2,4,5を1つずつ</div>
+        </div>
+
+        <div class="grid" id="grid"></div>
+
+        <div class="input-panel">
+            <button class="num-btn" onclick="inputNumber(1)">1</button>
+            <button class="num-btn" onclick="inputNumber(2)">2</button>
+            <button class="num-btn" onclick="inputNumber(4)">4</button>
+            <button class="num-btn" onclick="inputNumber(5)">5</button>
+            <button class="erase-btn" onclick="eraseCell()" title="消去">✕</button>
+        </div>
+
+        <div class="actions">
+            <button class="btn btn-hint" id="hint-btn" onclick="useHint()">ヒント (3)</button>
+            <button class="btn btn-new" onclick="newGame()">新しいゲーム</button>
+        </div>
+    </div>
+</div>
+
+<div class="overlay" id="overlay">
+    <div class="complete-card">
+        <div class="complete-emoji">🎉</div>
+        <div class="complete-title">クリア！</div>
+        <div class="complete-time" id="complete-time"></div>
+        <button class="btn-again" onclick="newGame()">もう一度遊ぶ</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
